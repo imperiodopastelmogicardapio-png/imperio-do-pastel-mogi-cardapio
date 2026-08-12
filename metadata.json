@@ -1,0 +1,6 @@
+{
+  "name": "Pastelaria Pro — Gestão & PDV",
+  "description": "Sistema completo de gestão para pastelarias com PDV, Delivery, Cardápio Digital QR Code, KDS, Mesas, Comandas, Estoque, Financeiro, CRM, Fidelidade, WhatsApp e Multi-loja.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
